@@ -1,0 +1,25 @@
+{
+  "name": "Komplett Elektro Installasjon AS",
+  "short_name": "Komplett",
+  "description": "Komplett Elektro Installasjon AS er et elektrofirma i Oslo som jobber med elektrisk installasjonsarbeid. Ring eller send e-post.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f2b705",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
